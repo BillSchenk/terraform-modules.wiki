@@ -28,6 +28,7 @@
         <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#attributes">Attributes</a></li>
         <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#changelog">Changelog</a>
           <ul>
+               <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#v101-2025-10-24">v1.0.1 (2025-10-24)</a></li>
                <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#v100-2025-10-24">v1.0.0 (2025-10-24)</a></li>
           </ul>
         </li>

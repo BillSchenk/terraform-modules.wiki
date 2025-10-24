@@ -5,7 +5,7 @@
 To use this module in your Terragrunt deploy, refer to the below example:
 ```hcl
 terraform {
-  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.0"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.1"
 }
 ```
 
@@ -13,7 +13,7 @@ terraform {
 
 ```hcl
 module "null_null_resource" {
-  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.0"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -57,6 +57,7 @@ No modules.
 | <a name="input_environment_variables"></a> [environment\_variables](#input\_environment\_variables) | Environment variables for the local-exec provisioner | `map(string)` | `{}` | no |
 | <a name="input_local_exec_command"></a> [local\_exec\_command](#input\_local\_exec\_command) | Command to execute locally | `string` | `"echo 'No command specified'"` | no |
 | <a name="input_local_exec_when"></a> [local\_exec\_when](#input\_local\_exec\_when) | When to run the local-exec provisioner | `string` | `"create"` | no |
+| <a name="input_module_version"></a> [module\_version](#input\_module\_version) | Version of the module to echo | `string` | `"1.0.1"` | no |
 | <a name="input_remote_exec_commands"></a> [remote\_exec\_commands](#input\_remote\_exec\_commands) | List of commands to execute remotely | `list(string)` | `null` | no |
 | <a name="input_triggers"></a> [triggers](#input\_triggers) | A map of arbitrary strings that, when changed, will trigger the recreation of the resource | `map(string)` | `{}` | no |
 | <a name="input_working_dir"></a> [working\_dir](#input\_working\_dir) | Working directory for the local-exec provisioner | `string` | `null` | no |
@@ -66,11 +67,17 @@ No modules.
 | Name | Description |
 |------|-------------|
 | <a name="output_id"></a> [id](#output\_id) | The ID of the null resource |
+| <a name="output_module_version"></a> [module\_version](#output\_module\_version) | The module version that was echoed |
 | <a name="output_triggers"></a> [triggers](#output\_triggers) | The triggers used for the null resource |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-10-24)
+
+- :twisted_rightwards_arrows:**[PR #8](https://github.com/BillSchenk/terraform-modules/pull/8)** - null 1.0.1
+- update null module to 1.0.1
 
 ## `v1.0.0` (2025-10-24)
 
