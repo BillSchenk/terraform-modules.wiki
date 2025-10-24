@@ -7,8 +7,8 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [aws/s3_bucket](/BillSchenk/terraform-modules/wiki/aws∕s3_bucket) | v1.0.3 |
-| [null/null_resource](/BillSchenk/terraform-modules/wiki/null∕null_resource) | v1.0.1 |
+| [aws/s3_bucket](/BillSchenk/terraform-modules/wiki/aws∕s3_bucket) | v1.1.0 |
+| [null/null_resource](/BillSchenk/terraform-modules/wiki/null∕null_resource) | v1.1.0 |
 
 ## How to Use
 
