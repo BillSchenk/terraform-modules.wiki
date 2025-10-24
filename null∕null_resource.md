@@ -5,15 +5,15 @@
 To use this module in your Terragrunt deploy, refer to the below example:
 ```hcl
 terraform {
-  source = "git@github.com:hirevue-org/hv-terraform-modules.git?ref=null_resource/v1.0.1"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.0"
 }
 ```
 
 ## Usage in Terraform
 
 ```hcl
-module "null_resource" {
-  source = "git@github.com:hirevue-org/hv-terraform-modules.git?ref=null_resource/v1.0.1"
+module "null_null_resource" {
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=null/null_resource/v1.0.0"
 
   # See inputs below for additional required parameters
 }
@@ -72,10 +72,6 @@ No modules.
 
 # Changelog
 
-## `v1.0.1` (2025-10-23)
+## `v1.0.0` (2025-10-24)
 
-- :twisted_rightwards_arrows:**[PR #2](https://github.com/BillSchenk/terraform-modules/pull/2)** - add changes
-
-## `v1.0.0` (2025-10-23)
-
-- :twisted_rightwards_arrows:**[PR #1](https://github.com/BillSchenk/terraform-modules/pull/1)** - initial modules
+- :twisted_rightwards_arrows:**[PR #3](https://github.com/BillSchenk/terraform-modules/pull/3)** - fix null resource

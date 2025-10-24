@@ -20,14 +20,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/BillSchenk/terraform-modules/wiki/null_resource"><b>null_resource</b></a></summary>
+      <summary><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource"><b>null/null_resource</b></a></summary>
       <ul>
-        <li><a href="/BillSchenk/terraform-modules/wiki/null_resource#usage">Usage</a></li>
-        <li><a href="/BillSchenk/terraform-modules/wiki/null_resource#attributes">Attributes</a></li>
-        <li><a href="/BillSchenk/terraform-modules/wiki/null_resource#changelog">Changelog</a>
+        <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#usage">Usage</a></li>
+        <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#attributes">Attributes</a></li>
+        <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#changelog">Changelog</a>
           <ul>
-               <li><a href="/BillSchenk/terraform-modules/wiki/null_resource#v101-2025-10-23">v1.0.1 (2025-10-23)</a></li>
-               <li><a href="/BillSchenk/terraform-modules/wiki/null_resource#v100-2025-10-23">v1.0.0 (2025-10-23)</a></li>
+               <li><a href="/BillSchenk/terraform-modules/wiki/null∕null_resource#v100-2025-10-24">v1.0.0 (2025-10-24)</a></li>
           </ul>
         </li>
       </ul>

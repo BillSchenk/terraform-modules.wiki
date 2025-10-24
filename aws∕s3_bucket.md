@@ -5,7 +5,7 @@
 To use this module in your Terragrunt deploy, refer to the below example:
 ```hcl
 terraform {
-  source = "git@github.com:hirevue-org/hv-terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
 }
 ```
 
@@ -13,7 +13,7 @@ terraform {
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git@github.com:hirevue-org/hv-terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
 
   # See inputs below for additional required parameters
 }
