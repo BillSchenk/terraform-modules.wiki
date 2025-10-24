@@ -5,7 +5,7 @@
 To use this module in your Terragrunt deploy, refer to the below example:
 ```hcl
 terraform {
-  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.2"
 }
 ```
 
@@ -13,7 +13,7 @@ terraform {
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.1"
+  source = "git@github.com:BillSchenk/terraform-modules.git?ref=aws/s3_bucket/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -54,7 +54,8 @@ No modules.
 | <a name="input_block_public_access"></a> [block\_public\_access](#input\_block\_public\_access) | Block all public access to the S3 bucket | `bool` | `true` | no |
 | <a name="input_encryption_algorithm"></a> [encryption\_algorithm](#input\_encryption\_algorithm) | Server-side encryption algorithm to use | `string` | `"AES256"` | no |
 | <a name="input_encryption_enabled"></a> [encryption\_enabled](#input\_encryption\_enabled) | Enable server-side encryption for the S3 bucket | `bool` | `true` | no |
-| <a name="input_lifecycle_rules"></a> [lifecycle\_rules](#input\_lifecycle\_rules) | List of lifecycle rules for the S3 bucket | <pre>list(object({<br/>    id                                    = string<br/>    status                                = string<br/>    expiration_days                       = optional(number)<br/>    noncurrent_version_expiration_days    = optional(number)<br/>  }))</pre> | `null` | no |
+| <a name="input_lifecycle_rules"></a> [lifecycle\_rules](#input\_lifecycle\_rules) | List of lifecycle rules for the S3 bucket | <pre>list(object({<br/>    id                                 = string<br/>    status                             = string<br/>    expiration_days                    = optional(number)<br/>    noncurrent_version_expiration_days = optional(number)<br/>  }))</pre> | `null` | no |
+| <a name="input_module_version"></a> [module\_version](#input\_module\_version) | Version of the module | `string` | `"1.0.2"` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to assign to the S3 bucket | `map(string)` | `{}` | no |
 | <a name="input_versioning_enabled"></a> [versioning\_enabled](#input\_versioning\_enabled) | Enable versioning for the S3 bucket | `bool` | `false` | no |
 
@@ -72,6 +73,11 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2025-10-24)
+
+- :twisted_rightwards_arrows:**[PR #6](https://github.com/BillSchenk/terraform-modules/pull/6)** - aws v1.0.1
+- update aws module 1.02
 
 ## `v1.0.1` (2025-10-23)
 
